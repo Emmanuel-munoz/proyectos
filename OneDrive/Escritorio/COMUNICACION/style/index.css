@@ -1,0 +1,159 @@
+        body {
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            min-height: 100vh;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+            color: white;
+            padding: 0.8rem 0;
+            margin-bottom: 0;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.15);
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            backdrop-filter: blur(10px);
+            transition: all 0.3s ease;
+        }
+        
+        .header.scrolled {
+            padding: 0.5rem 0;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+        }
+        
+        .main-container {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 15px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+            margin: 2rem auto;
+            margin-top: 6rem;
+            backdrop-filter: blur(10px);
+        }
+        
+        .section-header {
+            background: linear-gradient(45deg, #3498db, #2980b9);
+            color: white;
+            padding: 1.5rem;
+            border-radius: 10px;
+            margin-bottom: 2rem;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(52, 152, 219, 0.2);
+        }
+        
+        .card {
+            border: none;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            margin-bottom: 1.5rem;
+            overflow: hidden;
+            border: 1px solid #e9ecef;
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 35px rgba(44, 62, 80, 0.15), 0 8px 20px rgba(52, 152, 219, 0.1);
+            border: 1px solid rgba(52, 152, 219, 0.2);
+        }
+        
+        .card-header {
+            font-weight: 600;
+            font-size: 1.1rem;
+            border-bottom: 2px solid;
+            padding: 1rem 1.5rem;
+            background: #f8f9fa;
+        }
+        
+        .asertiva { border-left: 4px solid #5dade2; }
+        .asertiva .card-header { background: linear-gradient(45deg, #5dade2, #3498db); color: white; border-color: #3498db; }
+        
+        .agresiva { border-left: 4px solid #85929e; }
+        .agresiva .card-header { background: linear-gradient(45deg, #85929e, #5d6d7e); color: white; border-color: #5d6d7e; }
+        
+        .pasiva { border-left: 4px solid #aeb6bf; }
+        .pasiva .card-header { background: linear-gradient(45deg, #aeb6bf, #85929e); color: white; border-color: #85929e; }
+        
+        .pasivo-agresiva { border-left: 4px solid #7fb3d3; }
+        .pasivo-agresiva .card-header { background: linear-gradient(45deg, #7fb3d3, #5dade2); color: white; border-color: #5dade2; }
+        
+        .fatica { border-left: 4px solid #2980b9; }
+        .fatica .card-header { background: linear-gradient(45deg, #2980b9, #3498db); color: white; border-color: #3498db; }
+        
+        .poetica { border-left: 4px solid #5499c7; }
+        .poetica .card-header { background: linear-gradient(45deg, #5499c7, #2980b9); color: white; border-color: #2980b9; }
+        
+        .referencial { border-left: 4px solid #3498db; }
+        .referencial .card-header { background: linear-gradient(45deg, #3498db, #2471a3); color: white; border-color: #2471a3; }
+        
+        .apelativo { border-left: 4px solid #5dade2; }
+        .apelativo .card-header { background: linear-gradient(45deg, #5dade2, #3498db); color: white; border-color: #3498db; }
+        
+        .metalinguistico { border-left: 4px solid #2471a3; }
+        .metalinguistico .card-header { background: linear-gradient(45deg, #2471a3, #1f618d); color: white; border-color: #1f618d; }
+        
+        .emotiva { border-left: 4px solid #85929e; }
+        .emotiva .card-header { background: linear-gradient(45deg, #85929e, #566573); color: white; border-color: #566573; }
+        
+        .kinesica { border-left: 4px solid #7fb3d3; }
+        .kinesica .card-header { background: linear-gradient(45deg, #7fb3d3, #5499c7); color: white; border-color: #5499c7; }
+        
+        .emblemas { border-left: 4px solid #aeb6bf; }
+        .emblemas .card-header { background: linear-gradient(45deg, #aeb6bf, #85929e); color: white; border-color: #85929e; }
+        
+        .proxemia { border-left: 4px solid #2471a3; }
+        .proxemia .card-header { background: linear-gradient(45deg, #2471a3, #1f618d); color: white; border-color: #1f618d; }
+        
+        .microexpresiones { border-left: 4px solid #5499c7; }
+        .microexpresiones .card-header { background: linear-gradient(45deg, #5499c7, #2980b9); color: white; border-color: #2980b9; }
+        
+        .paralenguaje { border-left: 4px solid #3498db; }
+        .paralenguaje .card-header { background: linear-gradient(45deg, #3498db, #2471a3); color: white; border-color: #2471a3; }
+        
+        .example-box {
+            background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+            border-radius: 8px;
+            padding: 1rem;
+            margin-top: 1rem;
+            border-left: 3px solid #3498db;
+        }
+        
+        .icon {
+            font-size: 1.3rem;
+            margin-right: 0.5rem;
+        }
+        
+        h1 {
+            background: linear-gradient(45deg, #2c3e50, #34495e);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-weight: 600;
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+        
+        .navbar-brand {
+            font-weight: 600;
+            font-size: 1.5rem;
+        }
+        
+        .nav-link {
+            font-weight: 500;
+            transition: color 0.2s ease;
+        }
+        
+        .nav-link:hover {
+            color: #3498db !important;
+            transform: translateY(-1px);
+        }
+        
+        .section-header {
+            scroll-margin-top: 5rem;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
